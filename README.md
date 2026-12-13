@@ -44,7 +44,6 @@ Setup content type and create few entries
 Get Space ID, Access Token and explore code examples.
 
 Space ID - zubuy1u7jaww
-Access Token - LflpHUBYbi97ci9CpMRfkNNH1TWFJEKAwtzv6BCj-WM
 
 #### Install SDK
 
